@@ -1,0 +1,30 @@
+# Compiled Java files
+
+*.class
+
+# IntelliJ IDEA
+
+.idea/
+*.iml
+out/
+
+# VS Code settings
+
+.vscode/
+
+# Eclipse
+
+.project
+.classpath
+.settings/
+
+# NetBeans
+
+nbproject/
+build/
+dist/
+
+# OS files
+
+.DS_Store
+Thumbs.db
